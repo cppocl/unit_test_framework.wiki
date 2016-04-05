@@ -7,3 +7,5 @@ This framework is designed to test functions, member functions and also be able 
 
 Please let me know if you find and bugs and I will fix them.
 I will also consider any new feature requests, but I am not looking for contributors at the moment.
+
+There is also a document that explains the features of the framework in the test folder.
