@@ -9,3 +9,9 @@ Please let me know if you find and bugs and I will fix them.
 I will also consider any new feature requests, but I am not looking for contributors at the moment.
 
 There is also a document that explains the features of the framework in the test folder.
+
+This is a list of features that will be added to the unit test framework:
+* Custom logging
+* Break on error
+
+Code can be found here: https://github.com/cppocl/cppocl/tree/master/test
