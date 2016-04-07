@@ -2,6 +2,15 @@ Welcome to the cppocl wiki!
 
 Well I'm going to try and release some open source code this year, finally!
 
-This project aims to provide free, reliable and fully unit test code, which has been deliberately written to improve on prior art, in an attempt to avoid facing patent litigation.
+This project aims to provide free, reliable and fully unit test code, which works on Windows and Linux (and possible Mac).
 
-This project has had years of development, some of which I would say would be innovative, but in the end most of it has been abandoned because the threat alone of writing a line of code that can lead to a patent infringement has meant the risk is just too great.
+The aim is to provide a library which provides easy to learn and use classes, and also allow software to be developed quicker, and are easier to read and maintained.
+
+I focus on clean, efficient and readable code, and although the code may not always deliver on this goal, it will be continually refined and improved.
+
+All feedback is welcome and desired.
+
+The C++ unit test framework is the first of hopefully many components to be provided freely, although I have worked on many projects for many years and have come to the conclusion that the modern world of patents and litigation will make it difficult, if not impossible to release open source code in the future.
+
+Also it's important to be aware, although I don't copy other peoples work and this all my own work, I do use my own experience to develop code that might already exist in the open source community.
+
