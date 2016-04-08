@@ -15,5 +15,6 @@ There is also a document that explains the features of the framework in the test
 This is a list of features that will be added to the unit test framework:
 * Custom logging
 * Break on error
+* error codes returned from main
 
 Code can be found here: https://github.com/cppocl/cppocl/tree/master/test
