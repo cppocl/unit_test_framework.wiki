@@ -1,7 +1,5 @@
 Welcome to the cppocl wiki!
 
-Well I'm going to try and release some open source code this year, finally!
-
 This project aims to provide free, reliable and fully unit test code, which works on Windows and Linux (and possible Mac).
 
 The aim is to provide a library which provides easy to learn and use classes, and also allow software to be developed quicker, and are easier to read and maintained.
