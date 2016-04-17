@@ -1,3 +1,4 @@
+# Overview
 Welcome to cppocl/test which is where the C++ unit test framework can be found.
 To use this only requires including Test.hpp for each source code file that has unit tests, and TestClass.cpp needs to be added to the makefile or project file.
 
@@ -12,9 +13,15 @@ I will also consider any new feature requests, but I am not looking for contribu
 
 There is also a document that explains the features of the framework in the test folder.
 
+# Features
+* Check for true, false, <, <=, >, >=, == and !=
+* Check if exception is or is not thrown
+* Detect test failures from main function
+
+# Wish list
 This is a list of features that will be added to the unit test framework:
 * Custom logging
 * Break on error
-* Error codes returned from main
+
 
 Code can be found here: https://github.com/cppocl/cppocl/tree/master/test
