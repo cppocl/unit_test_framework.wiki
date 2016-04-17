@@ -19,6 +19,9 @@ There is also a document that explains the features of the framework in the test
 * Check if exception is or is not thrown
 * Detect test failures from main function
 * Logging to stdout and stderr
+* Header only library with only Test.hpp needing to be included
+* Written to be easy to write tests
+* library can be stored in any folder as files are relative to Test.hpp
 
 # Wish list
 This is a list of features that will be added to the unit test framework:
