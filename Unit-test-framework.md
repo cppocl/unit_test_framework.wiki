@@ -14,7 +14,7 @@ I will also consider any new feature requests, but I am not looking for contribu
 There is also a document that explains the features of the framework in the test folder.
 
 # Features
-* Perform checks for general tests, functions or member function for true, false, <, <=, >, >=, == and !=
+* Perform checks such as true, false, <, >, ==, !=, etc. on general tests, functions and member functions.
 * Test performance of general tests, functions or member functions.
 * Check if exception is or is not thrown
 * Detect test failures from main function
