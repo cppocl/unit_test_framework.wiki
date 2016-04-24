@@ -21,7 +21,7 @@ There is also a document that explains the features of the framework in the test
 * Logging to stdout and stderr
 * Header only library with only Test.hpp needing to be included
 * Written to be easy to write tests
-* library can be stored in any folder as files are relative to Test.hpp
+* Library can be stored in any folder as files are relative to Test.hpp
 * Builds on Linux and Windows 32/64 bit. Tested with Cygwin, gcc, MS Visual C++ 2005/2015.
 * Compliant with C++ 98 and C++ 11
 
