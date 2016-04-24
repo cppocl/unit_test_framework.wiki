@@ -22,6 +22,8 @@ There is also a document that explains the features of the framework in the test
 * Header only library with only Test.hpp needing to be included
 * Written to be easy to write tests
 * library can be stored in any folder as files are relative to Test.hpp
+* Builds on Linux and Windows 32/64 bit. Tested with Cygwin, gcc, MSVC 2005 and MSVC 2015.
+* Compliant with C++ 98 and C++ 11
 
 # Wish list
 This is a list of features that will be added to the unit test framework:
