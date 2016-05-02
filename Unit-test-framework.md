@@ -30,6 +30,7 @@ There is also a document that explains the features of the framework in the test
 This is a list of features that will be added to the unit test framework:
 * Break on error
 * Output failures in IDE friendly format
+* More...
 
 # Examples
 See - https://github.com/cppocl/cppocl/blob/master/test/Examples.cpp
