@@ -24,10 +24,10 @@ There is also a document that explains the features of the framework in the test
 * Library can be stored in any folder as files are relative to Test.hpp
 * Builds on Linux and Windows 32/64 bit. Tested with Cygwin, gcc, MS Visual C++ 2005/2015.
 * Compliant with C++ 98 and C++ 11
+* Custom logging
 
 # Wish list
 This is a list of features that will be added to the unit test framework:
-* Custom logging
 * Break on error
 * Output failures in IDE friendly format
 
