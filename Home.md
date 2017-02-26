@@ -12,7 +12,7 @@ The C++ unit test framework is the first of hopefully many components to be prov
 
 Also it's important to be aware, although I don't copy other peoples work and this all my own work, I do use my own experience to develop code that might already exist in the open source community.
 
-I am also using [#cppocl](https://twitter.com/hashtag/cppocl?src=hash) on Twitter, if you wish to follow progress or make requests.
+I am also using [Twitter/#cppocl](https://twitter.com/hashtag/cppocl?src=hash), if you wish to follow progress or make requests.
 
 ***
 
