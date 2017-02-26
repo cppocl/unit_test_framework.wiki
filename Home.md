@@ -14,11 +14,6 @@ Also it's important to be aware, although I don't copy other peoples work and th
 
 I am also using [#cppocl](https://twitter.com/hashtag/cppocl?src=hash) on Twitter, if you wish to follow progress or make requests.
 
-## List of C++ projects currently available
-### Unit Test framework
-Wiki - https://github.com/cppocl/cppocl/wiki/Unit-test-framework
-
-Code - https://github.com/cppocl/cppocl/tree/master/test
 ***
 
 You can also check out my other projects for C# located at https://github.com/csocl/
